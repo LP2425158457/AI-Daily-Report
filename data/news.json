@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:53:51.699656",
+  "last_updated": "2026-11-30T05:30:47.348445",
   "total": 52,
   "news": [
     {
@@ -75,6 +75,24 @@
       "id": "eaa081faccaa"
     },
     {
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探",
+      "id": "4ffb074b9fce"
+    },
+    {
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PH",
+      "id": "a3ee4af57458"
+    },
+    {
       "title": "图书作者指控英伟达做种盗版电子书",
       "url": "https://www.solidot.org/story?sid=86020",
       "image": "",
@@ -129,22 +147,31 @@
       "id": "d67514de2f6b"
     },
     {
-      "title": "文明的历史是小麦的历史",
-      "url": "https://www.solidot.org/story?sid=86013",
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "url": "https://sspai.com/post/119533",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "根据苏美尔神话，世界之初即无耕种也无畜牧和纺织，原神们生活窘迫，为此他们创造了谷之女神 Ashnan 和羊之神 Lahar，将他们派去帮助人类。Ashnan 和 Lahar 合作为神祇们提供了面包、酒、奶和兽皮。但众神们又争执起了谁的贡献更大。智慧之神 Enki 裁定谷之女神 Ashnan 贡献更大",
-      "id": "efbe7e4fe401"
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119533\" target",
+      "id": "e9872262e635"
     },
     {
-      "title": "欧盟委员会称浏览器竞争是 DMA 优先事项",
-      "url": "https://www.solidot.org/story?sid=86012",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "欧盟委员会回应了 Open Web Advocacy 的公开信，认可浏览器是互联网的入口，是内容出版商触达读者的主要方式，而浏览器竞争是 DMA（Digital Markets Act）的优先事项。欧盟委员会表示，目前正就相关事宜进行磋商，确保竞争对手的浏览器能在 iPhone 和 iPad 上与 ",
-      "id": "16e22e3f9f36"
+      "summary": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p>",
+      "id": "26027616df41"
+    },
+    {
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "url": "https://sspai.com/post/119133",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target",
+      "id": "e7c0e857d97a"
     },
     {
       "title": "「黑五」值得买：不容错过的数码硬件优惠",
@@ -192,40 +219,67 @@
       "id": "3161eb77ac53"
     },
     {
-      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "url": "https://sspai.com/post/116773",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。<a href=\"https://sspai.com/post/116773\" target=\"_blank\">查看全文</a>",
-      "id": "3a90399eb55c"
-    },
-    {
-      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "url": "https://sspai.com/post/119563",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。<a href=\"https://sspai.com/post/119563\" target=\"_blank\">查看全文</a>",
-      "id": "ed4fa7aa3e37"
-    },
-    {
-      "title": "我用AI做了一张两千年的中国历史地图",
-      "url": "https://sspai.com/post/117510",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。<a href=\"https://sspai.com/post/117510\" target=\"_blank\">查看全文</a>",
-      "id": "2c66fe572ad4"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s",
-      "id": "772e97788bfd"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Buda says hacker accessed 190K customers’ data by guessing a password\" class=\"",
+      "id": "a742110f3dd1"
+    },
+    {
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SpaceX, Tesla merger could come as early as year-end: WSJ\" class=\"type:primary",
+      "id": "c2cd8b179fd7"
+    },
+    {
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Dige",
+      "id": "221fe2088d6a"
+    },
+    {
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto ATM kiosks face potential January deadline in Massachusetts: Report\" cl",
+      "id": "04264e250b80"
+    },
+    {
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI agents can already move money — who is accountable when they get it wrong?\"",
+      "id": "a9fb0bd89ce3"
+    },
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Pots Money IBS exploit drains $5.71M in USDT on BNB Chain\" class=\"type:primary",
+      "id": "f9082ef33870"
+    },
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Musk says Google is interested in renting more computing capacity from SpaceX\"",
+      "id": "ff5e0e94c910"
     },
     {
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -237,58 +291,22 @@
       "id": "54d792e9818c"
     },
     {
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GV9V8Z9EXF3YR2PA2TVEJA/hi-crypto-paymentscoin.jpg",
-      "source": "CoinTelegraph",
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
+      "source": "Decrypt",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"ASEAN+3 agrees on initiative to explore crypto payments cooperation\" class=\"ty",
-      "id": "13d4d5b46180"
+      "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows o",
+      "id": "d32cd036a99a"
     },
     {
-      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GHPP2BJM5QSYM4XB8W5TP3/hi-gate-bhutan2.jpg",
-      "source": "CoinTelegraph",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png@png",
+      "source": "Decrypt",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance plans Asia hub in Bhutan, receives preliminary approval\" class=\"type:p",
-      "id": "545bbfdd214e"
-    },
-    {
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3AEQ9Y8JV78QH3H8M1G3403/analitycs2021-hype-1.jpg",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Franklin Templeton makes room for HYPE in crypto index ETF\" class=\"type:primar",
-      "id": "f35dd879a642"
-    },
-    {
-      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EZRZTWET1C6FPBGDJZHHK2/diamond-encased-bitcoins.png",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin whales pile into BTC despite shrinking profit cushion\" class=\"type:pri",
-      "id": "8ae6acdb3948"
-    },
-    {
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China sets March 2027 rollout for blockchain identity regulations\" class=\"type",
-      "id": "7b60c81e6218"
-    },
-    {
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ESH2B3W3M02NVS1RNS6AQH/crypto-bitcoin-btc-price-960x640-960x640.webp",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price drops below $59K as Anthropic joins tech stock rebound\" class=\"t",
-      "id": "7ce80a1a5e1b"
+      "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its model",
+      "id": "92bc8c253a5e"
     },
     {
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -343,24 +361,6 @@
       "category": "crypto",
       "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors antic",
       "id": "dd6d4faa2ee1"
-    },
-    {
-      "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-      "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
-      "source": "Decrypt",
-      "category": "crypto",
-      "summary": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potentia",
-      "id": "e928c12df3c0"
-    },
-    {
-      "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-      "url": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg@png",
-      "source": "Decrypt",
-      "category": "crypto",
-      "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs ai",
-      "id": "588dc60c0a47"
     },
     {
       "title": "OpenAI 发布 GPT-4.5 Turbo：速度提升 300%",
@@ -584,6 +584,24 @@
     ],
     "tech": [
       {
+        "title": "天文学家在月球表面下发现巨大隧道证据",
+        "url": "https://www.solidot.org/story?sid=86022",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探",
+        "id": "4ffb074b9fce"
+      },
+      {
+        "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+        "url": "https://www.solidot.org/story?sid=86021",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PH",
+        "id": "a3ee4af57458"
+      },
+      {
         "title": "图书作者指控英伟达做种盗版电子书",
         "url": "https://www.solidot.org/story?sid=86020",
         "image": "",
@@ -638,22 +656,31 @@
         "id": "d67514de2f6b"
       },
       {
-        "title": "文明的历史是小麦的历史",
-        "url": "https://www.solidot.org/story?sid=86013",
+        "title": "思维导图：要自己「画」，不要「读」别人的",
+        "url": "https://sspai.com/post/119533",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "根据苏美尔神话，世界之初即无耕种也无畜牧和纺织，原神们生活窘迫，为此他们创造了谷之女神 Ashnan 和羊之神 Lahar，将他们派去帮助人类。Ashnan 和 Lahar 合作为神祇们提供了面包、酒、奶和兽皮。但众神们又争执起了谁的贡献更大。智慧之神 Enki 裁定谷之女神 Ashnan 贡献更大",
-        "id": "efbe7e4fe401"
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119533\" target",
+        "id": "e9872262e635"
       },
       {
-        "title": "欧盟委员会称浏览器竞争是 DMA 优先事项",
-        "url": "https://www.solidot.org/story?sid=86012",
+        "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+        "url": "https://sspai.com/post/119766",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "欧盟委员会回应了 Open Web Advocacy 的公开信，认可浏览器是互联网的入口，是内容出版商触达读者的主要方式，而浏览器竞争是 DMA（Digital Markets Act）的优先事项。欧盟委员会表示，目前正就相关事宜进行磋商，确保竞争对手的浏览器能在 iPhone 和 iPad 上与 ",
-        "id": "16e22e3f9f36"
+        "summary": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p>",
+        "id": "26027616df41"
+      },
+      {
+        "title": "ArcZip：更关心「下一步」的解压工具",
+        "url": "https://sspai.com/post/119133",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target",
+        "id": "e7c0e857d97a"
       },
       {
         "title": "「黑五」值得买：不容错过的数码硬件优惠",
@@ -701,33 +728,6 @@
         "id": "3161eb77ac53"
       },
       {
-        "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-        "url": "https://sspai.com/post/116773",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。<a href=\"https://sspai.com/post/116773\" target=\"_blank\">查看全文</a>",
-        "id": "3a90399eb55c"
-      },
-      {
-        "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-        "url": "https://sspai.com/post/119563",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。<a href=\"https://sspai.com/post/119563\" target=\"_blank\">查看全文</a>",
-        "id": "ed4fa7aa3e37"
-      },
-      {
-        "title": "我用AI做了一张两千年的中国历史地图",
-        "url": "https://sspai.com/post/117510",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。<a href=\"https://sspai.com/post/117510\" target=\"_blank\">查看全文</a>",
-        "id": "2c66fe572ad4"
-      },
-      {
         "title": "苹果 M4 芯片 AI 性能跑分曝光",
         "source": "MacRumors",
         "category": "tech",
@@ -766,13 +766,67 @@
     ],
     "crypto": [
       {
-        "title": "Here’s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+        "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+        "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s",
-        "id": "772e97788bfd"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Buda says hacker accessed 190K customers’ data by guessing a password\" class=\"",
+        "id": "a742110f3dd1"
+      },
+      {
+        "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+        "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SpaceX, Tesla merger could come as early as year-end: WSJ\" class=\"type:primary",
+        "id": "c2cd8b179fd7"
+      },
+      {
+        "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+        "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Dige",
+        "id": "221fe2088d6a"
+      },
+      {
+        "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto ATM kiosks face potential January deadline in Massachusetts: Report\" cl",
+        "id": "04264e250b80"
+      },
+      {
+        "title": "AI agents can already move money — who is accountable when they get it wrong?",
+        "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI agents can already move money — who is accountable when they get it wrong?\"",
+        "id": "a9fb0bd89ce3"
+      },
+      {
+        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Pots Money IBS exploit drains $5.71M in USDT on BNB Chain\" class=\"type:primary",
+        "id": "f9082ef33870"
+      },
+      {
+        "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+        "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Musk says Google is interested in renting more computing capacity from SpaceX\"",
+        "id": "ff5e0e94c910"
       },
       {
         "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -784,58 +838,22 @@
         "id": "54d792e9818c"
       },
       {
-        "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-        "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GV9V8Z9EXF3YR2PA2TVEJA/hi-crypto-paymentscoin.jpg",
-        "source": "CoinTelegraph",
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
+        "source": "Decrypt",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"ASEAN+3 agrees on initiative to explore crypto payments cooperation\" class=\"ty",
-        "id": "13d4d5b46180"
+        "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows o",
+        "id": "d32cd036a99a"
       },
       {
-        "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-        "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GHPP2BJM5QSYM4XB8W5TP3/hi-gate-bhutan2.jpg",
-        "source": "CoinTelegraph",
+        "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+        "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png@png",
+        "source": "Decrypt",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance plans Asia hub in Bhutan, receives preliminary approval\" class=\"type:p",
-        "id": "545bbfdd214e"
-      },
-      {
-        "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-        "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3AEQ9Y8JV78QH3H8M1G3403/analitycs2021-hype-1.jpg",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Franklin Templeton makes room for HYPE in crypto index ETF\" class=\"type:primar",
-        "id": "f35dd879a642"
-      },
-      {
-        "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-        "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EZRZTWET1C6FPBGDJZHHK2/diamond-encased-bitcoins.png",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin whales pile into BTC despite shrinking profit cushion\" class=\"type:pri",
-        "id": "8ae6acdb3948"
-      },
-      {
-        "title": "China sets March 2027 rollout for blockchain identity regulations",
-        "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China sets March 2027 rollout for blockchain identity regulations\" class=\"type",
-        "id": "7b60c81e6218"
-      },
-      {
-        "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ESH2B3W3M02NVS1RNS6AQH/crypto-bitcoin-btc-price-960x640-960x640.webp",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price drops below $59K as Anthropic joins tech stock rebound\" class=\"t",
-        "id": "7ce80a1a5e1b"
+        "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its model",
+        "id": "92bc8c253a5e"
       },
       {
         "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -890,24 +908,6 @@
         "category": "crypto",
         "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors antic",
         "id": "dd6d4faa2ee1"
-      },
-      {
-        "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-        "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
-        "source": "Decrypt",
-        "category": "crypto",
-        "summary": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potentia",
-        "id": "e928c12df3c0"
-      },
-      {
-        "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-        "url": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg@png",
-        "source": "Decrypt",
-        "category": "crypto",
-        "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs ai",
-        "id": "588dc60c0a47"
       },
       {
         "title": "比特币突破 80000 美元",
