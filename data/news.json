@@ -1,7 +1,97 @@
 {
-  "last_updated": "2026-12-03T23:04:41.858562",
-  "total": 52,
+  "last_updated": "2026-12-04T12:19:25.704679",
+  "total": 60,
   "news": [
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50758376\">Comments</a>",
+      "id": "e76181397d71"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>",
+      "id": "f591d1f2ed32"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50756729\">Comments</a>",
+      "id": "b49a85c0a1f6"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50757548\">Comments</a>",
+      "id": "d8fbccd651f2"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50754860\">Comments</a>",
+      "id": "7cb8776d2f0b"
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50748168\">Comments</a>",
+      "id": "18444d173103"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50757517\">Comments</a>",
+      "id": "9a786e0da602"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "image": "",
+      "source": "Hacker News",
+      "category": "tech",
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50749139\">Comments</a>",
+      "id": "a370bb885d38"
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the cap",
+      "id": "622cb56fc4f7"
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working",
+      "id": "997a0dcb6740"
+    },
     {
       "title": "Rethinking governance for AI at scale",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
@@ -57,22 +147,67 @@
       "id": "35c5ff5e2d82"
     },
     {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "title": "世界最大野生动物通道在加州启用",
+      "url": "https://www.solidot.org/story?sid=86078",
       "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precis",
-      "id": "23560f7cb270"
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 38",
+      "id": "b6c03582f0ea"
     },
     {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "title": "亚马逊限制销售 AI 玩具",
+      "url": "https://www.solidot.org/story?sid=86077",
       "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "id": "3140687fcb51"
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过\n一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许",
+      "id": "b3753504e01c"
+    },
+    {
+      "title": "Mastodon 5.0 释出",
+      "url": "https://www.solidot.org/story?sid=86076",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起",
+      "id": "00f945859f43"
+    },
+    {
+      "title": "比特币币值跌至 5 万美元",
+      "url": "https://www.solidot.org/story?sid=86075",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、Open",
+      "id": "f608d6d33828"
+    },
+    {
+      "title": "工信部起草人形机器人人机关系伦理标准",
+      "url": "https://www.solidot.org/story?sid=86074",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功",
+      "id": "fe88dab70529"
+    },
+    {
+      "title": "今年冬季中国气温总体偏高",
+      "url": "https://www.solidot.org/story?sid=86073",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中国气温总体偏高，但冷暖起伏大，冷空气过程和寒潮频次偏多，呈前冬冷、后冬暖，12 月上旬后期至 1 月上旬总体偏冷，1 月中旬至 2 月总体偏",
+      "id": "791fc6f0049c"
+    },
+    {
+      "title": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "url": "https://www.solidot.org/story?sid=86072",
+      "image": "",
+      "source": "Solidot",
+      "category": "tech",
+      "summary": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000 多个现存物种，它们代表了一个经数亿年演化塑造而成的古老谱系",
+      "id": "de8675fdd784"
     },
     {
       "title": "水熊虫如何在无水条件下存活 30 年",
@@ -84,67 +219,40 @@
       "id": "1683d275632a"
     },
     {
-      "title": "DARPA 测试轨道装配和制造",
-      "url": "https://www.solidot.org/story?sid=86070",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "url": "https://sspai.com/post/120038",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des",
-      "id": "898e6d1a35a3"
+      "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=\"https://sspai.com/post/120038\" target",
+      "id": "fd662ede52b8"
     },
     {
-      "title": "美国男性的睾酮水平过去十年略有上升",
-      "url": "https://www.solidot.org/story?sid=86069",
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "url": "https://sspai.com/post/119145",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高&nbsp; 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健",
-      "id": "9d7c3f31c456"
+      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？<a href=\"https://sspai.com/post/119145\" target=\"_blank\">查看全文</a>",
+      "id": "eff37a5735ca"
     },
     {
-      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-      "url": "https://www.solidot.org/story?sid=86068",
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "url": "https://sspai.com/post/119956",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ",
-      "id": "c10801b42f10"
+      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=\"https://sspai.com/post/119956\" target",
+      "id": "ff5a19993ec2"
     },
     {
-      "title": "中国游戏市场收入今年预计突破 3700 亿",
-      "url": "https://www.solidot.org/story?sid=86067",
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "url": "https://sspai.com/post/119998",
       "image": "",
-      "source": "Solidot",
+      "source": "少数派",
       "category": "tech",
-      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370",
-      "id": "1ab739b6e965"
-    },
-    {
-      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-      "url": "https://www.solidot.org/story?sid=86066",
-      "image": "",
-      "source": "Solidot",
-      "category": "tech",
-      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了",
-      "id": "1cd9ca8389e3"
-    },
-    {
-      "title": "科学家发现能抑制食欲的新物质",
-      "url": "https://www.solidot.org/story?sid=86065",
-      "image": "",
-      "source": "Solidot",
-      "category": "tech",
-      "summary": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发",
-      "id": "cbf3d68d7547"
-    },
-    {
-      "title": "《堡垒之夜》支持 Linux",
-      "url": "https://www.solidot.org/story?sid=86064",
-      "image": "",
-      "source": "Solidot",
-      "category": "tech",
-      "summary": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launche",
-      "id": "a392de48d86a"
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。<a href=\"https://sspai.com/post/119998\" target=\"_blank\">查看全文</a>",
+      "id": "5a7a210adbaf"
     },
     {
       "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
@@ -183,49 +291,40 @@
       "id": "072ea80b1912"
     },
     {
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "url": "https://sspai.com/post/119918",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=\"https://sspai.com/post/119918\" target=\"_blank\">查看全文</a>",
-      "id": "6350f39414cb"
-    },
-    {
-      "title": "入门到精通：从今天开始成为感冒专家",
-      "url": "https://sspai.com/post/84574",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=\"https://sspai.com/post/84574\" target=\"_blank\">查看全文</a>",
-      "id": "7e575fa8a7dc"
-    },
-    {
-      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-      "url": "https://sspai.com/post/119867",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...<a href=\"https://sspai.com/post/119867\" target",
-      "id": "a697a7491535"
-    },
-    {
-      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-      "url": "https://sspai.com/post/119902",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。<a href=\"https://sspai.com/post/119902\" target=\"_blank\">查看全文</a>",
-      "id": "14408af467fd"
-    },
-    {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "id": "8caee0cc8b87"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price tags $50K as developers pledge January quantum ‘proposals’\" clas",
+      "id": "7e8ff458c335"
+    },
+    {
+      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hardware wallet implants may share a source, Mark Karpelès says\" class=\"type:p",
+      "id": "72f4258f542f"
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\" class=\"t",
+      "id": "4e3c120fb23b"
+    },
+    {
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum’s next post-quantum test puts 65,536 validators on the clock\" class=\"",
+      "id": "5fb74a71474d"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -237,58 +336,40 @@
       "id": "772e97788bfd"
     },
     {
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Upbit parent co-founder tenders resignation over regulatory hurdles\" class=\"ty",
-      "id": "6e9c74123627"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’\" cla",
+      "id": "ad58203d456d"
     },
     {
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikit",
-      "id": "5724aff76497"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump signs law making data centers pay their own grid costs\" class=\"type:prim",
+      "id": "a5987b7b602e"
     },
     {
-      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing\" ",
-      "id": "204f336d32d0"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "id": "8caee0cc8b87"
     },
     {
-      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
-      "source": "CoinTelegraph",
+      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+      "source": "Decrypt",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO tells Senate he believes company’s chips are being smuggled to Chin",
-      "id": "8d33dd638654"
-    },
-    {
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto stocks plunge as cybersecurity shares rally on AI security fears\" class",
-      "id": "f641c7ee23a4"
-    },
-    {
-      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump Media reveals Bitcoin loan terms as sell-off pressures collateral\" class",
-      "id": "d419128cc865"
+      "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
+      "id": "0ac10498ef78"
     },
     {
       "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
@@ -352,15 +433,6 @@
       "category": "crypto",
       "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate ",
       "id": "9a017bcea6fc"
-    },
-    {
-      "title": "This Week, Crypto Remembered What Its Name Means",
-      "url": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg@png",
-      "source": "Decrypt",
-      "category": "crypto",
-      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-      "id": "593cee239196"
     },
     {
       "title": "OpenAI 发布 GPT-4.5 Turbo：速度提升 300%",
@@ -474,6 +546,24 @@
   "categories": {
     "ai": [
       {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the cap",
+        "id": "622cb56fc4f7"
+      },
+      {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working",
+        "id": "997a0dcb6740"
+      },
+      {
         "title": "Rethinking governance for AI at scale",
         "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
         "image": "",
@@ -528,24 +618,6 @@
         "id": "35c5ff5e2d82"
       },
       {
-        "title": "Building the next cognitive network",
-        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precis",
-        "id": "23560f7cb270"
-      },
-      {
-        "title": "The Download: AI’s impacts on cryptography and medicine",
-        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-        "id": "3140687fcb51"
-      },
-      {
         "title": "OpenAI 发布 GPT-4.5 Turbo：速度提升 300%",
         "source": "OpenAI Blog",
         "category": "ai",
@@ -584,6 +656,141 @@
     ],
     "tech": [
       {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50758376\">Comments</a>",
+        "id": "e76181397d71"
+      },
+      {
+        "title": "An OS with no threads: The Actor Model",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>",
+        "id": "f591d1f2ed32"
+      },
+      {
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50756729\">Comments</a>",
+        "id": "b49a85c0a1f6"
+      },
+      {
+        "title": "Avoiding embarrassment is getting expensive",
+        "url": "https://tornikeo.com/avoiding-embarrassment/",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50757548\">Comments</a>",
+        "id": "d8fbccd651f2"
+      },
+      {
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50754860\">Comments</a>",
+        "id": "7cb8776d2f0b"
+      },
+      {
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50748168\">Comments</a>",
+        "id": "18444d173103"
+      },
+      {
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50757517\">Comments</a>",
+        "id": "9a786e0da602"
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "image": "",
+        "source": "Hacker News",
+        "category": "tech",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50749139\">Comments</a>",
+        "id": "a370bb885d38"
+      },
+      {
+        "title": "世界最大野生动物通道在加州启用",
+        "url": "https://www.solidot.org/story?sid=86078",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 38",
+        "id": "b6c03582f0ea"
+      },
+      {
+        "title": "亚马逊限制销售 AI 玩具",
+        "url": "https://www.solidot.org/story?sid=86077",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过\n一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许",
+        "id": "b3753504e01c"
+      },
+      {
+        "title": "Mastodon 5.0 释出",
+        "url": "https://www.solidot.org/story?sid=86076",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起",
+        "id": "00f945859f43"
+      },
+      {
+        "title": "比特币币值跌至 5 万美元",
+        "url": "https://www.solidot.org/story?sid=86075",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、Open",
+        "id": "f608d6d33828"
+      },
+      {
+        "title": "工信部起草人形机器人人机关系伦理标准",
+        "url": "https://www.solidot.org/story?sid=86074",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功",
+        "id": "fe88dab70529"
+      },
+      {
+        "title": "今年冬季中国气温总体偏高",
+        "url": "https://www.solidot.org/story?sid=86073",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中国气温总体偏高，但冷暖起伏大，冷空气过程和寒潮频次偏多，呈前冬冷、后冬暖，12 月上旬后期至 1 月上旬总体偏冷，1 月中旬至 2 月总体偏",
+        "id": "791fc6f0049c"
+      },
+      {
+        "title": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+        "url": "https://www.solidot.org/story?sid=86072",
+        "image": "",
+        "source": "Solidot",
+        "category": "tech",
+        "summary": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000 多个现存物种，它们代表了一个经数亿年演化塑造而成的古老谱系",
+        "id": "de8675fdd784"
+      },
+      {
         "title": "水熊虫如何在无水条件下存活 30 年",
         "url": "https://www.solidot.org/story?sid=86071",
         "image": "",
@@ -593,67 +800,40 @@
         "id": "1683d275632a"
       },
       {
-        "title": "DARPA 测试轨道装配和制造",
-        "url": "https://www.solidot.org/story?sid=86070",
+        "title": "本周看什么 | 最近值得一看的 9 部作品",
+        "url": "https://sspai.com/post/120038",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des",
-        "id": "898e6d1a35a3"
+        "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=\"https://sspai.com/post/120038\" target",
+        "id": "fd662ede52b8"
       },
       {
-        "title": "美国男性的睾酮水平过去十年略有上升",
-        "url": "https://www.solidot.org/story?sid=86069",
+        "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+        "url": "https://sspai.com/post/119145",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高&nbsp; 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健",
-        "id": "9d7c3f31c456"
+        "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？<a href=\"https://sspai.com/post/119145\" target=\"_blank\">查看全文</a>",
+        "id": "eff37a5735ca"
       },
       {
-        "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-        "url": "https://www.solidot.org/story?sid=86068",
+        "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+        "url": "https://sspai.com/post/119956",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ",
-        "id": "c10801b42f10"
+        "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=\"https://sspai.com/post/119956\" target",
+        "id": "ff5a19993ec2"
       },
       {
-        "title": "中国游戏市场收入今年预计突破 3700 亿",
-        "url": "https://www.solidot.org/story?sid=86067",
+        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "url": "https://sspai.com/post/119998",
         "image": "",
-        "source": "Solidot",
+        "source": "少数派",
         "category": "tech",
-        "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370",
-        "id": "1ab739b6e965"
-      },
-      {
-        "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-        "url": "https://www.solidot.org/story?sid=86066",
-        "image": "",
-        "source": "Solidot",
-        "category": "tech",
-        "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了",
-        "id": "1cd9ca8389e3"
-      },
-      {
-        "title": "科学家发现能抑制食欲的新物质",
-        "url": "https://www.solidot.org/story?sid=86065",
-        "image": "",
-        "source": "Solidot",
-        "category": "tech",
-        "summary": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发",
-        "id": "cbf3d68d7547"
-      },
-      {
-        "title": "《堡垒之夜》支持 Linux",
-        "url": "https://www.solidot.org/story?sid=86064",
-        "image": "",
-        "source": "Solidot",
-        "category": "tech",
-        "summary": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launche",
-        "id": "a392de48d86a"
+        "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。<a href=\"https://sspai.com/post/119998\" target=\"_blank\">查看全文</a>",
+        "id": "5a7a210adbaf"
       },
       {
         "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
@@ -690,42 +870,6 @@
         "category": "tech",
         "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=\"https://sspai.com/post/119930\" target=\"_blank\">查看全文</a>",
         "id": "072ea80b1912"
-      },
-      {
-        "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-        "url": "https://sspai.com/post/119918",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=\"https://sspai.com/post/119918\" target=\"_blank\">查看全文</a>",
-        "id": "6350f39414cb"
-      },
-      {
-        "title": "入门到精通：从今天开始成为感冒专家",
-        "url": "https://sspai.com/post/84574",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=\"https://sspai.com/post/84574\" target=\"_blank\">查看全文</a>",
-        "id": "7e575fa8a7dc"
-      },
-      {
-        "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-        "url": "https://sspai.com/post/119867",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...<a href=\"https://sspai.com/post/119867\" target",
-        "id": "a697a7491535"
-      },
-      {
-        "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-        "url": "https://sspai.com/post/119902",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。<a href=\"https://sspai.com/post/119902\" target=\"_blank\">查看全文</a>",
-        "id": "14408af467fd"
       },
       {
         "title": "苹果 M4 芯片 AI 性能跑分曝光",
@@ -766,13 +910,40 @@
     ],
     "crypto": [
       {
-        "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
+        "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "id": "8caee0cc8b87"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price tags $50K as developers pledge January quantum ‘proposals’\" clas",
+        "id": "7e8ff458c335"
+      },
+      {
+        "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+        "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hardware wallet implants may share a source, Mark Karpelès says\" class=\"type:p",
+        "id": "72f4258f542f"
+      },
+      {
+        "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+        "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\" class=\"t",
+        "id": "4e3c120fb23b"
+      },
+      {
+        "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+        "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum’s next post-quantum test puts 65,536 validators on the clock\" class=\"",
+        "id": "5fb74a71474d"
       },
       {
         "title": "Here’s what happened in crypto today",
@@ -784,58 +955,40 @@
         "id": "772e97788bfd"
       },
       {
-        "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-        "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png",
+        "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+        "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Upbit parent co-founder tenders resignation over regulatory hurdles\" class=\"ty",
-        "id": "6e9c74123627"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’\" cla",
+        "id": "ad58203d456d"
       },
       {
-        "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png",
+        "title": "Trump signs law making data centers pay their own grid costs",
+        "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikit",
-        "id": "5724aff76497"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump signs law making data centers pay their own grid costs\" class=\"type:prim",
+        "id": "a5987b7b602e"
       },
       {
-        "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-        "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
+        "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+        "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing\" ",
-        "id": "204f336d32d0"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+        "id": "8caee0cc8b87"
       },
       {
-        "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-        "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
-        "source": "CoinTelegraph",
+        "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+        "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+        "source": "Decrypt",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO tells Senate he believes company’s chips are being smuggled to Chin",
-        "id": "8d33dd638654"
-      },
-      {
-        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-        "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto stocks plunge as cybersecurity shares rally on AI security fears\" class",
-        "id": "f641c7ee23a4"
-      },
-      {
-        "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-        "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump Media reveals Bitcoin loan terms as sell-off pressures collateral\" class",
-        "id": "d419128cc865"
+        "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
+        "id": "0ac10498ef78"
       },
       {
         "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
@@ -899,15 +1052,6 @@
         "category": "crypto",
         "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate ",
         "id": "9a017bcea6fc"
-      },
-      {
-        "title": "This Week, Crypto Remembered What Its Name Means",
-        "url": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/eli-ben-sasson-starkware-decrypt-style-gID_7.jpg@png",
-        "source": "Decrypt",
-        "category": "crypto",
-        "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-        "id": "593cee239196"
       },
       {
         "title": "比特币突破 80000 美元",
