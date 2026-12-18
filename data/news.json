@@ -1,78 +1,114 @@
 {
-  "last_updated": "2026-12-17T04:06:28.427857",
+  "last_updated": "2026-12-18T03:28:43.641770",
   "total": 60,
   "news": [
     {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>",
-      "id": "39fecddaae76"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>",
+      "id": "6cead18cce11"
     },
     {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>",
-      "id": "652865279968"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>",
+      "id": "b6f2058b48c0"
     },
     {
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>",
-      "id": "0e013fa227c9"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>",
+      "id": "cec035384389"
     },
     {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>",
-      "id": "a9135a315589"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50945279\">Comments</a>",
+      "id": "5d119fd46d37"
     },
     {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>",
-      "id": "1fa157060e54"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50931799\">Comments</a>",
+      "id": "fc5acfd2993b"
     },
     {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>",
-      "id": "cc2df9450fee"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>",
+      "id": "1af96f92c710"
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50925298\">Comments</a>",
-      "id": "6cbd3286ba25"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>",
+      "id": "890430af49b7"
     },
     {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "image": "",
       "source": "Hacker News",
       "category": "tech",
-      "summary": "<a href=\"https://news.ycombinator.com/item?id=50927560\">Comments</a>",
-      "id": "5ac4e7b1d6ef"
+      "summary": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>",
+      "id": "c3071c6809b9"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality ",
+      "id": "75b3a6c53b62"
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
+      "id": "77eb320a22ff"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern",
+      "id": "43eacf377b54"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "image": "",
+      "source": "MIT Tech Review",
+      "category": "ai",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ",
+      "id": "7dd0269e6686"
     },
     {
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -111,112 +147,121 @@
       "id": "4122a19a4489"
     },
     {
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much ",
-      "id": "5dc754cd418f"
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "id": "41b4940814d6"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data",
-      "id": "5de6394fcbb3"
-    },
-    {
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "image": "",
-      "source": "MIT Tech Review",
-      "category": "ai",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, ",
-      "id": "f1f9a64ac065"
-    },
-    {
-      "title": "《Squadron 42》将于 6 月 30 日发售",
-      "url": "https://www.solidot.org/story?sid=86188",
+      "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+      "url": "https://www.solidot.org/story?sid=86198",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导",
-      "id": "147bb47f3499"
+      "summary": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。长期以来，科学家",
+      "id": "667ba0ed1d9b"
     },
     {
-      "title": "欧盟成员国同意启动自己的载人航天项目",
-      "url": "https://www.solidot.org/story?sid=86187",
+      "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+      "url": "https://www.solidot.org/story?sid=86197",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 10",
-      "id": "d5bc4fdeb774"
+      "summary": "面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 Photoshop 2027。生成式 AI 开关已提供给 Ph",
+      "id": "f75e24c5b05f"
     },
     {
-      "title": "尼安德特人曾用赭石处理兽皮",
-      "url": "https://www.solidot.org/story?sid=86186",
+      "title": "几乎没多少人吃了足够的水果",
+      "url": "https://www.solidot.org/story?sid=86196",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两",
-      "id": "c2defa1c2bd5"
+      "summary": "多吃水果是健康建议中最少引起争议的一项，但根据发表在《The Lancet Public Health》期刊上的一项分析，没有多少人真正做到多吃水果。对全世界 204 个国家和地区的饮食情况的分析发现，每天水果摄入量达到 345 克的成年人比例不足 1%。水果摄入不足是导致健康寿命损失的主要饮食因素",
+      "id": "dd29a99168ac"
     },
     {
-      "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
-      "url": "https://www.solidot.org/story?sid=86185",
+      "title": "英国计划向每户家庭每年征收 150 英镑以资助 BBC",
+      "url": "https://www.solidot.org/story?sid=86195",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交",
-      "id": "b868bd9be9d6"
+      "summary": "英国政府计划从 2028 年起，用对每户家庭每年征收 150 英镑取代沿用了几十年的 BBC 电视牌照费制度。无论居民是否收看 BBC 节目，均需缴纳此费用。该提案将使 2300 万户家庭的年度支出从目前的 180 英镑降至 150 英镑。BBC 是英国最大的媒体机构，通过电视、广播和数字平台提供新",
+      "id": "b0d8c902e80c"
     },
     {
-      "title": "美国卫星市场面临发射危机",
-      "url": "https://www.solidot.org/story?sid=86184",
+      "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
+      "url": "https://www.solidot.org/story?sid=86194",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已经停止销售 2028 年之后的 Falcon 9 商业发射服务，而 Starship 还没有完",
-      "id": "53b3eeaf7f6c"
+      "summary": "研究人员测序了在法国发掘出的六具古代人类遗骸的基因组，意外发现其中一位女性有西伯利亚的血统。这位女性生活在 2.3 万年前的法国 Cuzoul de Vers。一位生活在 2.4 万年前、西伯利亚贝加尔湖附近 Mal’ta 遗址发现的人类遗骸携带有相似的西伯利亚血统。两地相距 6900 公里。这一发",
+      "id": "8f7c45c90f86"
     },
     {
-      "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
-      "url": "https://www.solidot.org/story?sid=86183",
+      "title": "中国碳排放预计十年来首次下降",
+      "url": "https://www.solidot.org/story?sid=86193",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法律风险，因此 Meta 公司正从盗版书数据转向购买实体书收集",
-      "id": "040ac87b9875"
+      "summary": "全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。全球碳计划数据显示，中国上一次年度碳排放量下降是在 2016 年，当时中国经济增速降至 25 年来最低水平，并着手重整煤炭行业",
+      "id": "f2bf85f1f377"
     },
     {
-      "title": "香港日语测试 40 人疑因集体作弊被取消考试资格",
-      "url": "https://www.solidot.org/story?sid=86182",
+      "title": "LG 电视固件包含针对评测网站的特别优化",
+      "url": "https://www.solidot.org/story?sid=86192",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "负责在香港举行日本语能力测试（JLPT）的香港日本语教育研究会 15 日发布消息称，已取消在本月 6 日考试中违规使用接收设备（耳机）或使用嫌疑较大的 40 名考生的应试资格。JLPT是外国人取得日本的在留资格和在日就业的必要条件。6 日的考试中发生疑似利用微型耳机从外部接收答案信息的集体作弊情况。",
-      "id": "8015daf72f55"
+      "summary": "电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍",
+      "id": "f331a332b750"
     },
     {
-      "title": "研究证实有健康的胖子",
-      "url": "https://www.solidot.org/story?sid=86181",
+      "title": "Google 将允许美国学校退出 AI Mode",
+      "url": "https://www.solidot.org/story?sid=86191",
       "image": "",
       "source": "Solidot",
       "category": "tech",
-      "summary": "长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、",
-      "id": "abc4df57eb5c"
+      "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，",
+      "id": "faac85eb7ce7"
+    },
+    {
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "url": "https://sspai.com/post/120954",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=\"https://sspai.com/post/120954\" target=\"_blank\">查看全文</a>",
+      "id": "c00430b8118f"
+    },
+    {
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "url": "https://sspai.com/post/99910",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。<a href=\"https://sspai.com/post/99910\" target=\"_blank\">查看全文</a>",
+      "id": "41dee2bec082"
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
+      "id": "e0ee591089f2"
+    },
+    {
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "url": "https://sspai.com/post/120850",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...<a href=\"https://sspai.com/post/120850\" target",
+      "id": "fd49b7eb3130"
+    },
+    {
+      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+      "url": "https://sspai.com/post/120537",
+      "image": "",
+      "source": "少数派",
+      "category": "tech",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120537\" target",
+      "id": "d771ece4fe12"
     },
     {
       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
@@ -246,67 +291,31 @@
       "id": "9878ead9788b"
     },
     {
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "url": "https://sspai.com/post/118379",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
-      "id": "16814925208b"
-    },
-    {
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "url": "https://sspai.com/post/120800",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
-      "id": "ba73cb3444ab"
-    },
-    {
-      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-      "url": "https://sspai.com/post/120727",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120727\" target",
-      "id": "b3d4e55eb90d"
-    },
-    {
-      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-      "url": "https://sspai.com/post/120587",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...<a href=\"https://sspai.com/post/120587\" target",
-      "id": "754774ece9c4"
-    },
-    {
-      "title": "这个跨年夜，来贵阳和科技一起过节",
-      "url": "https://sspai.com/post/120730",
-      "image": "",
-      "source": "少数派",
-      "category": "tech",
-      "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...<a href=\"https://sspai.com/post/120730\" target",
-      "id": "6fc0eb35e6f3"
-    },
-    {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SEC staff says certain DeFi lending activities don’t require registration\" cla",
-      "id": "e26d228c28d3"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase joins OKX in offering retail perpetual futures in Australia\" class=\"t",
+      "id": "62b1f3d445c9"
     },
     {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Robinhood joins crypto firms seeking US national bank charters\" class=\"type:pr",
-      "id": "58415d928f36"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Block agrees to $964M penalty over Cash App anti-money laundering failures\" cl",
+      "id": "d1492c7c3837"
+    },
+    {
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+      "source": "CoinTelegraph",
+      "category": "crypto",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\"",
+      "id": "4bb830b80747"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -318,121 +327,112 @@
       "id": "772e97788bfd"
     },
     {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin mining could make a comeback as AI economics shift: Schwab strategist\"",
-      "id": "e6341dc5a98e"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Base forms quantum security group with Coinbase, Ledger and Uniswap\" class=\"ty",
+      "id": "8122542ee1a9"
     },
     {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png",
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Commodity markets split on 24/7 trading as crypto platforms gain ground\" class",
-      "id": "98e00dfc57f9"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Japan’s megabanks near stablecoin trading approval: Report\" class=\"type:primar",
+      "id": "2a107df6483d"
     },
     {
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Drift Foundation says recovery efforts will continue despite Velocity closure\"",
-      "id": "b44b72600e02"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base\"",
+      "id": "d5dd450a3e10"
     },
     {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
       "source": "CoinTelegraph",
       "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Gemini seeks $50M debt raise, flags potential Bitcoin sales\" class=\"type:prima",
-      "id": "8336b4172407"
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia, Brazil move to close gaps in crypto regulation\" class=\"type:primaryIma",
+      "id": "b9289afe9fbc"
     },
     {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
-      "source": "CoinTelegraph",
-      "category": "crypto",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax\" ",
-      "id": "72fc652c37a5"
-    },
-    {
-      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the lim",
-      "id": "38a511115c1a"
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa",
+      "id": "e36c97dcd7cd"
     },
     {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method i",
-      "id": "2b07f67e84f8"
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ",
+      "id": "8200593ae082"
     },
     {
-      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-      "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial inte",
-      "id": "1dcbfeec8f73"
+      "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restri",
+      "id": "8ff810105172"
     },
     {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh ",
-      "id": "a70b65f563c2"
+      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "id": "0d1b364ab171"
     },
     {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already comprom",
-      "id": "4336b6d32c61"
+      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a ",
+      "id": "bdaf2df37d66"
     },
     {
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate w",
-      "id": "ffc0cbc5c40e"
+      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "id": "ad06dad116ee"
     },
     {
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach",
-      "id": "088d3c232888"
+      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o",
+      "id": "f882297e971b"
     },
     {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
       "source": "Decrypt",
       "category": "crypto",
-      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. ",
-      "id": "9176acc0ae44"
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking ",
+      "id": "8463e63e0a79"
     },
     {
       "title": "OpenAI 发布 GPT-4.5 Turbo：速度提升 300%",
@@ -546,6 +546,42 @@
   "categories": {
     "ai": [
       {
+        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+        "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality ",
+        "id": "75b3a6c53b62"
+      },
+      {
+        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
+        "id": "77eb320a22ff"
+      },
+      {
+        "title": "Why is the world so worried about China’s control of rare earths?",
+        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern",
+        "id": "43eacf377b54"
+      },
+      {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "image": "",
+        "source": "MIT Tech Review",
+        "category": "ai",
+        "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ",
+        "id": "7dd0269e6686"
+      },
+      {
         "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
         "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
         "image": "",
@@ -580,42 +616,6 @@
         "category": "ai",
         "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. B",
         "id": "4122a19a4489"
-      },
-      {
-        "title": "Introducing AI @ Work",
-        "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much ",
-        "id": "5dc754cd418f"
-      },
-      {
-        "title": "The Download: Teaching robots to move and the AI clone economy",
-        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-        "id": "41b4940814d6"
-      },
-      {
-        "title": "AI taught robots to think. Now they need to learn to move.",
-        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data",
-        "id": "5de6394fcbb3"
-      },
-      {
-        "title": "We might be easier to clone than we think",
-        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-        "image": "",
-        "source": "MIT Tech Review",
-        "category": "ai",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, ",
-        "id": "f1f9a64ac065"
       },
       {
         "title": "OpenAI 发布 GPT-4.5 Turbo：速度提升 300%",
@@ -656,148 +656,193 @@
     ],
     "tech": [
       {
-        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "url": "https://news.ycombinator.com/item?id=50927980",
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>",
-        "id": "39fecddaae76"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>",
+        "id": "6cead18cce11"
       },
       {
-        "title": "The end of Anna's Archive",
-        "url": "https://annas-archive.gl/",
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>",
-        "id": "652865279968"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>",
+        "id": "b6f2058b48c0"
       },
       {
-        "title": "Own Your Phone",
-        "url": "https://www.ownyourphone.org/",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>",
-        "id": "0e013fa227c9"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>",
+        "id": "cec035384389"
       },
       {
-        "title": "Linux privilege escalation on every kernel from v4.20",
-        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "title": "Mathocalypse Tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker/",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>",
-        "id": "a9135a315589"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50945279\">Comments</a>",
+        "id": "5d119fd46d37"
       },
       {
-        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>",
-        "id": "1fa157060e54"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50931799\">Comments</a>",
+        "id": "fc5acfd2993b"
       },
       {
-        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://opencode.ai/changelog/v2.6.0",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>",
-        "id": "cc2df9450fee"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>",
+        "id": "1af96f92c710"
       },
       {
-        "title": "Gemini Live 1 and Gemini Live Duplex 1",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "title": "Internet Friends",
+        "url": "https://xkcd.com/3338/",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50925298\">Comments</a>",
-        "id": "6cbd3286ba25"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>",
+        "id": "890430af49b7"
       },
       {
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "url": "https://wisdomtable.ai/",
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
         "image": "",
         "source": "Hacker News",
         "category": "tech",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50927560\">Comments</a>",
-        "id": "5ac4e7b1d6ef"
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>",
+        "id": "c3071c6809b9"
       },
       {
-        "title": "《Squadron 42》将于 6 月 30 日发售",
-        "url": "https://www.solidot.org/story?sid=86188",
+        "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+        "url": "https://www.solidot.org/story?sid=86198",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导",
-        "id": "147bb47f3499"
+        "summary": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。长期以来，科学家",
+        "id": "667ba0ed1d9b"
       },
       {
-        "title": "欧盟成员国同意启动自己的载人航天项目",
-        "url": "https://www.solidot.org/story?sid=86187",
+        "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+        "url": "https://www.solidot.org/story?sid=86197",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为期十年的欧洲载人航天计划的第一阶段。该计划总耗资将达到 10",
-        "id": "d5bc4fdeb774"
+        "summary": "面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 Photoshop 2027。生成式 AI 开关已提供给 Ph",
+        "id": "f75e24c5b05f"
       },
       {
-        "title": "尼安德特人曾用赭石处理兽皮",
-        "url": "https://www.solidot.org/story?sid=86186",
+        "title": "几乎没多少人吃了足够的水果",
+        "url": "https://www.solidot.org/story?sid=86196",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具加工皮革，还会收集赭石。这是考古学家首次发现尼安德特人将这两",
-        "id": "c2defa1c2bd5"
+        "summary": "多吃水果是健康建议中最少引起争议的一项，但根据发表在《The Lancet Public Health》期刊上的一项分析，没有多少人真正做到多吃水果。对全世界 204 个国家和地区的饮食情况的分析发现，每天水果摄入量达到 345 克的成年人比例不足 1%。水果摄入不足是导致健康寿命损失的主要饮食因素",
+        "id": "dd29a99168ac"
       },
       {
-        "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
-        "url": "https://www.solidot.org/story?sid=86185",
+        "title": "英国计划向每户家庭每年征收 150 英镑以资助 BBC",
+        "url": "https://www.solidot.org/story?sid=86195",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较去年全年增长了 210%。金额暴涨的主要原因是最大加密货币交",
-        "id": "b868bd9be9d6"
+        "summary": "英国政府计划从 2028 年起，用对每户家庭每年征收 150 英镑取代沿用了几十年的 BBC 电视牌照费制度。无论居民是否收看 BBC 节目，均需缴纳此费用。该提案将使 2300 万户家庭的年度支出从目前的 180 英镑降至 150 英镑。BBC 是英国最大的媒体机构，通过电视、广播和数字平台提供新",
+        "id": "b0d8c902e80c"
       },
       {
-        "title": "美国卫星市场面临发射危机",
-        "url": "https://www.solidot.org/story?sid=86184",
+        "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
+        "url": "https://www.solidot.org/story?sid=86194",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已经停止销售 2028 年之后的 Falcon 9 商业发射服务，而 Starship 还没有完",
-        "id": "53b3eeaf7f6c"
+        "summary": "研究人员测序了在法国发掘出的六具古代人类遗骸的基因组，意外发现其中一位女性有西伯利亚的血统。这位女性生活在 2.3 万年前的法国 Cuzoul de Vers。一位生活在 2.4 万年前、西伯利亚贝加尔湖附近 Mal’ta 遗址发现的人类遗骸携带有相似的西伯利亚血统。两地相距 6900 公里。这一发",
+        "id": "8f7c45c90f86"
       },
       {
-        "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
-        "url": "https://www.solidot.org/story?sid=86183",
+        "title": "中国碳排放预计十年来首次下降",
+        "url": "https://www.solidot.org/story?sid=86193",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法律风险，因此 Meta 公司正从盗版书数据转向购买实体书收集",
-        "id": "040ac87b9875"
+        "summary": "全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。全球碳计划数据显示，中国上一次年度碳排放量下降是在 2016 年，当时中国经济增速降至 25 年来最低水平，并着手重整煤炭行业",
+        "id": "f2bf85f1f377"
       },
       {
-        "title": "香港日语测试 40 人疑因集体作弊被取消考试资格",
-        "url": "https://www.solidot.org/story?sid=86182",
+        "title": "LG 电视固件包含针对评测网站的特别优化",
+        "url": "https://www.solidot.org/story?sid=86192",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "负责在香港举行日本语能力测试（JLPT）的香港日本语教育研究会 15 日发布消息称，已取消在本月 6 日考试中违规使用接收设备（耳机）或使用嫌疑较大的 40 名考生的应试资格。JLPT是外国人取得日本的在留资格和在日就业的必要条件。6 日的考试中发生疑似利用微型耳机从外部接收答案信息的集体作弊情况。",
-        "id": "8015daf72f55"
+        "summary": "电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍",
+        "id": "f331a332b750"
       },
       {
-        "title": "研究证实有健康的胖子",
-        "url": "https://www.solidot.org/story?sid=86181",
+        "title": "Google 将允许美国学校退出 AI Mode",
+        "url": "https://www.solidot.org/story?sid=86191",
         "image": "",
         "source": "Solidot",
         "category": "tech",
-        "summary": "长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、",
-        "id": "abc4df57eb5c"
+        "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，",
+        "id": "faac85eb7ce7"
+      },
+      {
+        "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+        "url": "https://sspai.com/post/120954",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=\"https://sspai.com/post/120954\" target=\"_blank\">查看全文</a>",
+        "id": "c00430b8118f"
+      },
+      {
+        "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+        "url": "https://sspai.com/post/99910",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。<a href=\"https://sspai.com/post/99910\" target=\"_blank\">查看全文</a>",
+        "id": "41dee2bec082"
+      },
+      {
+        "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+        "url": "https://sspai.com/post/120090",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
+        "id": "e0ee591089f2"
+      },
+      {
+        "title": "趁着年底，我们把几款复古周边做成了盲盒",
+        "url": "https://sspai.com/post/120850",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...<a href=\"https://sspai.com/post/120850\" target",
+        "id": "fd49b7eb3130"
+      },
+      {
+        "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+        "url": "https://sspai.com/post/120537",
+        "image": "",
+        "source": "少数派",
+        "category": "tech",
+        "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120537\" target",
+        "id": "d771ece4fe12"
       },
       {
         "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
@@ -825,51 +870,6 @@
         "category": "tech",
         "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。<a href=\"https://sspai.com/post/94969\" target=\"_blank\">查看全文</a>",
         "id": "9878ead9788b"
-      },
-      {
-        "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-        "url": "https://sspai.com/post/118379",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
-        "id": "16814925208b"
-      },
-      {
-        "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-        "url": "https://sspai.com/post/120800",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
-        "id": "ba73cb3444ab"
-      },
-      {
-        "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-        "url": "https://sspai.com/post/120727",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120727\" target",
-        "id": "b3d4e55eb90d"
-      },
-      {
-        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-        "url": "https://sspai.com/post/120587",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...<a href=\"https://sspai.com/post/120587\" target",
-        "id": "754774ece9c4"
-      },
-      {
-        "title": "这个跨年夜，来贵阳和科技一起过节",
-        "url": "https://sspai.com/post/120730",
-        "image": "",
-        "source": "少数派",
-        "category": "tech",
-        "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...<a href=\"https://sspai.com/post/120730\" target",
-        "id": "6fc0eb35e6f3"
       },
       {
         "title": "苹果 M4 芯片 AI 性能跑分曝光",
@@ -910,22 +910,31 @@
     ],
     "crypto": [
       {
-        "title": "SEC staff says certain DeFi lending activities don’t require registration",
-        "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+        "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+        "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SEC staff says certain DeFi lending activities don’t require registration\" cla",
-        "id": "e26d228c28d3"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase joins OKX in offering retail perpetual futures in Australia\" class=\"t",
+        "id": "62b1f3d445c9"
       },
       {
-        "title": "Robinhood joins crypto firms seeking US national bank charters",
-        "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+        "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+        "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Robinhood joins crypto firms seeking US national bank charters\" class=\"type:pr",
-        "id": "58415d928f36"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Block agrees to $964M penalty over Cash App anti-money laundering failures\" cl",
+        "id": "d1492c7c3837"
+      },
+      {
+        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+        "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+        "source": "CoinTelegraph",
+        "category": "crypto",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\"",
+        "id": "4bb830b80747"
       },
       {
         "title": "Here’s what happened in crypto today",
@@ -937,121 +946,112 @@
         "id": "772e97788bfd"
       },
       {
-        "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-        "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+        "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+        "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin mining could make a comeback as AI economics shift: Schwab strategist\"",
-        "id": "e6341dc5a98e"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Base forms quantum security group with Coinbase, Ledger and Uniswap\" class=\"ty",
+        "id": "8122542ee1a9"
       },
       {
-        "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-        "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png",
+        "title": "Japan’s megabanks near stablecoin trading approval: Report",
+        "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Commodity markets split on 24/7 trading as crypto platforms gain ground\" class",
-        "id": "98e00dfc57f9"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Japan’s megabanks near stablecoin trading approval: Report\" class=\"type:primar",
+        "id": "2a107df6483d"
       },
       {
-        "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-        "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
+        "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+        "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Drift Foundation says recovery efforts will continue despite Velocity closure\"",
-        "id": "b44b72600e02"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base\"",
+        "id": "d5dd450a3e10"
       },
       {
-        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
+        "title": "Russia, Brazil move to close gaps in crypto regulation",
+        "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
         "source": "CoinTelegraph",
         "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Gemini seeks $50M debt raise, flags potential Bitcoin sales\" class=\"type:prima",
-        "id": "8336b4172407"
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia, Brazil move to close gaps in crypto regulation\" class=\"type:primaryIma",
+        "id": "b9289afe9fbc"
       },
       {
-        "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-        "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
-        "source": "CoinTelegraph",
-        "category": "crypto",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax\" ",
-        "id": "72fc652c37a5"
-      },
-      {
-        "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-        "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+        "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+        "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the lim",
-        "id": "38a511115c1a"
+        "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa",
+        "id": "e36c97dcd7cd"
       },
       {
-        "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-        "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+        "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+        "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method i",
-        "id": "2b07f67e84f8"
+        "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ",
+        "id": "8200593ae082"
       },
       {
-        "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-        "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
+        "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+        "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial inte",
-        "id": "1dcbfeec8f73"
+        "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restri",
+        "id": "8ff810105172"
       },
       {
-        "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-        "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+        "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+        "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh ",
-        "id": "a70b65f563c2"
+        "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+        "id": "0d1b364ab171"
       },
       {
-        "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-        "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
+        "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+        "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already comprom",
-        "id": "4336b6d32c61"
+        "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a ",
+        "id": "bdaf2df37d66"
       },
       {
-        "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-        "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+        "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate w",
-        "id": "ffc0cbc5c40e"
+        "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+        "id": "ad06dad116ee"
       },
       {
-        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
+        "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+        "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach",
-        "id": "088d3c232888"
+        "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet o",
+        "id": "f882297e971b"
       },
       {
-        "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-        "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png",
+        "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+        "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png",
         "source": "Decrypt",
         "category": "crypto",
-        "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. ",
-        "id": "9176acc0ae44"
+        "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking ",
+        "id": "8463e63e0a79"
       },
       {
         "title": "比特币突破 80000 美元",
